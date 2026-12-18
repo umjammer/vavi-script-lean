@@ -63,7 +63,6 @@ class TestCase {
     }
 
     @Test
-    //@EnabledIfSystemProperty(named = "vavi.test", matches = "ide")
     void test1() throws Exception {
         int l = 1;
         for (var line : Files.readString(Path.of(lean)).split("\n"))
